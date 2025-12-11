@@ -1,0 +1,501 @@
+customer_id,customer_name,join_date,customer_segment,region,country,lifetime_value
+CUST00001,Customer 001,2022-05-08,Regular,Latin America,Mexico,5170.81
+CUST00002,Customer 002,2023-12-30,Regular,Europe,USA,8195.9
+CUST00003,Customer 003,2022-10-21,New,Middle East,USA,2581.56
+CUST00004,Customer 004,2023-11-24,Regular,North America,Mexico,2536.83
+CUST00005,Customer 005,2022-11-06,Premium,Middle East,Canada,8151.07
+CUST00006,Customer 006,2022-05-04,Regular,Asia Pacific,Mexico,673.4
+CUST00007,Customer 007,2022-07-20,Regular,Europe,USA,7884.32
+CUST00008,Customer 008,2022-08-24,Regular,North America,USA,7639.27
+CUST00009,Customer 009,2022-10-03,Regular,Europe,Canada,7488.74
+CUST00010,Customer 010,2022-04-22,Premium,Middle East,Canada,8061.96
+CUST00011,Customer 011,2022-01-30,Regular,Asia Pacific,Mexico,9043.25
+CUST00012,Customer 012,2023-10-04,New,Middle East,USA,7825.97
+CUST00013,Customer 013,2023-07-09,Regular,Asia Pacific,Mexico,8553.7
+CUST00014,Customer 014,2023-08-03,Regular,Europe,Mexico,2185.44
+CUST00015,Customer 015,2023-08-21,Premium,Latin America,Mexico,870.44
+CUST00016,Customer 016,2023-08-28,Premium,Middle East,USA,8884.2
+CUST00017,Customer 017,2023-12-19,Regular,Middle East,Canada,2501.31
+CUST00018,Customer 018,2023-08-15,Premium,North America,Canada,2195.93
+CUST00019,Customer 019,2022-10-11,New,Latin America,Mexico,4440.05
+CUST00020,Customer 020,2022-07-21,New,Europe,Mexico,1104.05
+CUST00021,Customer 021,2023-02-01,Regular,Middle East,Canada,5680.6
+CUST00022,Customer 022,2023-05-07,Premium,Latin America,Mexico,6317.11
+CUST00023,Customer 023,2023-07-05,Regular,Asia Pacific,Canada,8341.0
+CUST00024,Customer 024,2023-08-24,Premium,Middle East,Canada,1277.63
+CUST00025,Customer 025,2022-04-19,Regular,Europe,Canada,7892.91
+CUST00026,Customer 026,2022-06-29,Regular,Latin America,USA,639.96
+CUST00027,Customer 027,2022-04-15,New,North America,Mexico,5196.12
+CUST00028,Customer 028,2022-12-12,Regular,Europe,USA,656.75
+CUST00029,Customer 029,2022-06-15,Regular,Latin America,USA,5105.55
+CUST00030,Customer 030,2023-01-17,Premium,Asia Pacific,USA,5127.95
+CUST00031,Customer 031,2023-11-14,Premium,North America,USA,7160.1
+CUST00032,Customer 032,2022-08-15,Regular,Latin America,Canada,9602.46
+CUST00033,Customer 033,2022-08-28,Regular,Latin America,Canada,4671.7
+CUST00034,Customer 034,2023-01-10,Regular,Latin America,USA,4918.68
+CUST00035,Customer 035,2023-04-23,Premium,Middle East,Mexico,7153.88
+CUST00036,Customer 036,2023-02-22,Premium,Europe,Mexico,9286.1
+CUST00037,Customer 037,2023-02-08,New,Asia Pacific,Mexico,9110.87
+CUST00038,Customer 038,2022-10-21,New,North America,Mexico,4119.36
+CUST00039,Customer 039,2023-07-06,Regular,Middle East,Canada,7922.28
+CUST00040,Customer 040,2023-09-02,Regular,North America,Canada,7102.83
+CUST00041,Customer 041,2023-02-15,Regular,Middle East,USA,5866.67
+CUST00042,Customer 042,2023-05-25,Regular,Europe,Canada,7801.0
+CUST00043,Customer 043,2022-11-30,Regular,Middle East,USA,9183.73
+CUST00044,Customer 044,2023-07-11,New,North America,USA,721.69
+CUST00045,Customer 045,2023-05-09,New,Latin America,Mexico,2746.33
+CUST00046,Customer 046,2022-04-30,New,Middle East,USA,7458.26
+CUST00047,Customer 047,2022-07-28,Regular,Asia Pacific,USA,6074.93
+CUST00048,Customer 048,2023-05-12,Regular,North America,USA,9159.76
+CUST00049,Customer 049,2022-07-10,Regular,Middle East,USA,6432.68
+CUST00050,Customer 050,2022-08-25,Regular,Europe,USA,5010.03
+CUST00051,Customer 051,2022-09-22,Regular,Asia Pacific,Canada,6768.21
+CUST00052,Customer 052,2022-12-25,Regular,Asia Pacific,Canada,9165.73
+CUST00053,Customer 053,2022-06-14,Regular,Latin America,Mexico,6197.19
+CUST00054,Customer 054,2022-06-28,Regular,Latin America,Mexico,7424.54
+CUST00055,Customer 055,2023-04-16,New,North America,Canada,3462.2
+CUST00056,Customer 056,2023-02-22,New,Middle East,Canada,4768.88
+CUST00057,Customer 057,2023-08-15,Regular,Europe,USA,6969.84
+CUST00058,Customer 058,2023-01-20,Premium,Latin America,Canada,6288.13
+CUST00059,Customer 059,2023-06-29,New,Europe,Canada,4070.44
+CUST00060,Customer 060,2023-07-29,Premium,Middle East,USA,9163.76
+CUST00061,Customer 061,2023-07-12,Regular,Latin America,Mexico,776.27
+CUST00062,Customer 062,2022-03-13,Premium,North America,USA,9491.38
+CUST00063,Customer 063,2022-06-15,New,Europe,Canada,8081.21
+CUST00064,Customer 064,2023-07-23,Premium,Latin America,Canada,1212.16
+CUST00065,Customer 065,2022-06-27,New,Latin America,USA,2119.46
+CUST00066,Customer 066,2022-11-29,Regular,North America,Mexico,2397.89
+CUST00067,Customer 067,2022-11-21,Regular,Middle East,Canada,3260.78
+CUST00068,Customer 068,2023-05-14,Regular,Middle East,USA,8891.87
+CUST00069,Customer 069,2023-05-28,Regular,North America,USA,3870.94
+CUST00070,Customer 070,2023-12-15,Premium,North America,Canada,2832.91
+CUST00071,Customer 071,2022-02-17,Regular,North America,Mexico,1988.14
+CUST00072,Customer 072,2023-10-28,Premium,Asia Pacific,Canada,9185.51
+CUST00073,Customer 073,2023-02-11,Regular,Latin America,Mexico,4931.65
+CUST00074,Customer 074,2022-07-31,Premium,North America,Canada,2110.16
+CUST00075,Customer 075,2022-09-30,Premium,Middle East,USA,8817.75
+CUST00076,Customer 076,2023-05-02,Regular,Europe,Canada,4450.77
+CUST00077,Customer 077,2023-11-30,Regular,Asia Pacific,Mexico,1567.16
+CUST00078,Customer 078,2023-10-31,Premium,Middle East,Mexico,4117.55
+CUST00079,Customer 079,2023-07-31,Regular,North America,Mexico,3260.41
+CUST00080,Customer 080,2022-12-01,Premium,Europe,USA,5333.14
+CUST00081,Customer 081,2022-10-06,New,Latin America,Canada,2872.51
+CUST00082,Customer 082,2023-06-10,Regular,Middle East,Canada,872.47
+CUST00083,Customer 083,2023-02-17,Regular,Asia Pacific,Mexico,8161.67
+CUST00084,Customer 084,2023-08-19,New,Asia Pacific,USA,9389.79
+CUST00085,Customer 085,2022-04-12,Premium,Latin America,Canada,8713.32
+CUST00086,Customer 086,2023-07-16,Regular,Middle East,Mexico,5001.52
+CUST00087,Customer 087,2022-05-23,New,Asia Pacific,Canada,7961.27
+CUST00088,Customer 088,2023-11-06,Regular,North America,USA,9137.72
+CUST00089,Customer 089,2022-12-11,Regular,North America,Mexico,1986.81
+CUST00090,Customer 090,2022-07-09,New,Europe,Canada,3056.24
+CUST00091,Customer 091,2022-10-20,Regular,Middle East,Canada,9328.02
+CUST00092,Customer 092,2023-10-03,Premium,North America,Canada,5977.42
+CUST00093,Customer 093,2023-07-13,Premium,Asia Pacific,Canada,4959.43
+CUST00094,Customer 094,2023-03-27,Premium,Middle East,Canada,4696.44
+CUST00095,Customer 095,2023-05-12,Regular,Middle East,USA,9618.18
+CUST00096,Customer 096,2022-11-24,New,Latin America,USA,5663.0
+CUST00097,Customer 097,2023-02-15,Regular,Latin America,Canada,6404.44
+CUST00098,Customer 098,2022-11-03,Premium,Middle East,USA,4860.36
+CUST00099,Customer 099,2023-04-23,Regular,Europe,Mexico,9647.03
+CUST00100,Customer 100,2022-04-25,Regular,Asia Pacific,Mexico,642.65
+CUST00101,Customer 101,2023-02-14,Premium,Asia Pacific,Canada,2882.95
+CUST00102,Customer 102,2023-11-27,Regular,Middle East,USA,9172.2
+CUST00103,Customer 103,2023-09-19,Regular,Asia Pacific,USA,6820.3
+CUST00104,Customer 104,2022-11-29,Regular,Asia Pacific,Mexico,3357.15
+CUST00105,Customer 105,2023-10-17,Regular,Europe,USA,5608.56
+CUST00106,Customer 106,2022-12-02,Regular,North America,Mexico,1770.77
+CUST00107,Customer 107,2023-08-31,Regular,Asia Pacific,USA,1279.08
+CUST00108,Customer 108,2023-05-15,Regular,Middle East,Mexico,4358.26
+CUST00109,Customer 109,2023-03-02,Regular,Middle East,Mexico,938.78
+CUST00110,Customer 110,2023-07-06,Regular,North America,Canada,556.74
+CUST00111,Customer 111,2022-09-27,Regular,North America,Canada,4058.52
+CUST00112,Customer 112,2022-07-16,Premium,Europe,Canada,9328.08
+CUST00113,Customer 113,2022-03-09,New,North America,Mexico,6896.73
+CUST00114,Customer 114,2022-09-27,Regular,Europe,Mexico,1225.83
+CUST00115,Customer 115,2022-09-14,Regular,Middle East,Canada,1487.89
+CUST00116,Customer 116,2022-07-03,Regular,North America,Mexico,5586.55
+CUST00117,Customer 117,2023-09-16,Regular,Asia Pacific,Canada,5303.53
+CUST00118,Customer 118,2022-11-24,Premium,Latin America,Mexico,6210.21
+CUST00119,Customer 119,2023-05-04,New,Middle East,USA,4545.62
+CUST00120,Customer 120,2023-03-06,Regular,North America,Mexico,4344.29
+CUST00121,Customer 121,2022-03-21,Premium,Middle East,Mexico,5760.04
+CUST00122,Customer 122,2022-10-20,Regular,Latin America,USA,8016.62
+CUST00123,Customer 123,2022-03-27,Regular,Latin America,Mexico,7764.75
+CUST00124,Customer 124,2022-10-28,Regular,Asia Pacific,Canada,9274.85
+CUST00125,Customer 125,2023-04-19,Premium,North America,Mexico,7814.02
+CUST00126,Customer 126,2022-12-17,Regular,Middle East,Mexico,5321.42
+CUST00127,Customer 127,2022-07-15,Regular,Asia Pacific,Canada,3193.98
+CUST00128,Customer 128,2022-08-26,New,Latin America,Mexico,3969.14
+CUST00129,Customer 129,2022-03-26,New,North America,Mexico,8331.36
+CUST00130,Customer 130,2023-03-13,Regular,Latin America,Canada,987.03
+CUST00131,Customer 131,2022-03-28,New,Asia Pacific,Canada,2037.63
+CUST00132,Customer 132,2023-02-15,New,Middle East,Mexico,5608.78
+CUST00133,Customer 133,2023-07-07,Premium,Asia Pacific,USA,4780.64
+CUST00134,Customer 134,2023-08-25,Premium,North America,Mexico,3594.46
+CUST00135,Customer 135,2023-02-12,Regular,North America,Canada,7330.98
+CUST00136,Customer 136,2022-10-12,New,Latin America,USA,4297.39
+CUST00137,Customer 137,2023-12-04,Regular,Asia Pacific,Mexico,7901.05
+CUST00138,Customer 138,2022-06-14,Regular,Asia Pacific,Canada,7097.98
+CUST00139,Customer 139,2023-07-06,Regular,Middle East,USA,7394.02
+CUST00140,Customer 140,2022-08-19,Regular,North America,Canada,6023.72
+CUST00141,Customer 141,2023-10-29,Premium,Asia Pacific,Mexico,3584.61
+CUST00142,Customer 142,2023-08-15,Regular,Middle East,Mexico,2151.65
+CUST00143,Customer 143,2022-01-09,New,Latin America,Canada,4630.34
+CUST00144,Customer 144,2022-08-01,Regular,Middle East,Canada,9203.09
+CUST00145,Customer 145,2022-03-31,Premium,North America,USA,1940.73
+CUST00146,Customer 146,2023-07-04,New,North America,USA,686.05
+CUST00147,Customer 147,2022-06-21,Regular,Latin America,Canada,8566.27
+CUST00148,Customer 148,2023-04-23,Regular,Middle East,Mexico,5358.64
+CUST00149,Customer 149,2023-02-20,Regular,Asia Pacific,Mexico,6436.99
+CUST00150,Customer 150,2023-12-23,Regular,North America,Canada,9742.35
+CUST00151,Customer 151,2022-05-28,New,Latin America,Canada,3784.02
+CUST00152,Customer 152,2022-06-01,New,Middle East,Canada,9371.36
+CUST00153,Customer 153,2022-06-15,Regular,North America,USA,1764.56
+CUST00154,Customer 154,2023-08-11,Premium,Europe,Canada,2426.24
+CUST00155,Customer 155,2022-12-02,New,Europe,Canada,1193.8
+CUST00156,Customer 156,2023-08-30,Regular,Latin America,Mexico,4246.58
+CUST00157,Customer 157,2022-04-30,Regular,Asia Pacific,USA,6257.35
+CUST00158,Customer 158,2022-07-14,Regular,North America,USA,8291.63
+CUST00159,Customer 159,2022-02-19,Regular,Latin America,Mexico,922.14
+CUST00160,Customer 160,2023-03-26,Regular,Asia Pacific,Canada,4264.31
+CUST00161,Customer 161,2023-07-07,Regular,Middle East,Canada,3020.64
+CUST00162,Customer 162,2022-04-30,Regular,Asia Pacific,USA,4829.8
+CUST00163,Customer 163,2022-07-27,Premium,Europe,USA,2614.98
+CUST00164,Customer 164,2022-11-23,New,Europe,Canada,6186.18
+CUST00165,Customer 165,2023-01-22,Premium,Latin America,Canada,1179.32
+CUST00166,Customer 166,2022-01-31,New,Europe,Canada,3810.14
+CUST00167,Customer 167,2022-11-02,Premium,Asia Pacific,Mexico,7461.85
+CUST00168,Customer 168,2023-02-23,Regular,Middle East,Mexico,5988.11
+CUST00169,Customer 169,2022-07-11,New,Europe,Mexico,7322.23
+CUST00170,Customer 170,2023-11-22,New,Europe,Mexico,1741.3
+CUST00171,Customer 171,2023-06-26,Regular,Europe,Mexico,3253.78
+CUST00172,Customer 172,2023-10-02,New,Latin America,USA,8927.55
+CUST00173,Customer 173,2023-01-11,New,North America,USA,1841.07
+CUST00174,Customer 174,2023-11-05,Regular,Middle East,USA,2994.2
+CUST00175,Customer 175,2023-11-24,Regular,Middle East,Canada,1727.29
+CUST00176,Customer 176,2022-07-15,New,Asia Pacific,Mexico,3970.6
+CUST00177,Customer 177,2022-01-08,Premium,Middle East,Canada,3965.57
+CUST00178,Customer 178,2023-08-06,Regular,North America,Canada,8020.23
+CUST00179,Customer 179,2023-10-01,New,Asia Pacific,Canada,6940.75
+CUST00180,Customer 180,2023-08-25,Regular,Asia Pacific,Canada,1904.24
+CUST00181,Customer 181,2022-03-14,Premium,North America,Mexico,7731.37
+CUST00182,Customer 182,2023-06-01,Regular,Latin America,USA,6500.03
+CUST00183,Customer 183,2022-03-16,Regular,Latin America,USA,8552.75
+CUST00184,Customer 184,2022-05-15,Premium,North America,USA,821.96
+CUST00185,Customer 185,2023-02-22,Regular,Middle East,Canada,3859.89
+CUST00186,Customer 186,2022-03-24,Premium,North America,Mexico,3201.93
+CUST00187,Customer 187,2023-03-18,Regular,Europe,Canada,6938.25
+CUST00188,Customer 188,2022-12-06,Regular,Middle East,Canada,8221.19
+CUST00189,Customer 189,2022-07-07,Premium,North America,Mexico,6611.87
+CUST00190,Customer 190,2022-09-30,Regular,North America,Canada,1340.83
+CUST00191,Customer 191,2022-12-22,New,Latin America,Canada,2540.71
+CUST00192,Customer 192,2022-05-28,Regular,Latin America,Mexico,8436.71
+CUST00193,Customer 193,2023-04-22,New,Latin America,Canada,6955.58
+CUST00194,Customer 194,2023-10-24,Regular,Europe,Canada,7708.04
+CUST00195,Customer 195,2022-07-12,New,Middle East,Mexico,8920.34
+CUST00196,Customer 196,2022-12-08,Premium,Asia Pacific,Mexico,1818.09
+CUST00197,Customer 197,2022-11-08,Regular,North America,USA,3408.6
+CUST00198,Customer 198,2022-07-20,Regular,Latin America,Canada,1732.7
+CUST00199,Customer 199,2022-09-12,New,Asia Pacific,Canada,2526.12
+CUST00200,Customer 200,2022-06-11,Regular,Asia Pacific,USA,5805.77
+CUST00201,Customer 201,2022-06-09,Regular,Latin America,USA,8728.07
+CUST00202,Customer 202,2022-12-12,Premium,Europe,Canada,5530.19
+CUST00203,Customer 203,2023-04-12,Regular,Europe,USA,8639.98
+CUST00204,Customer 204,2022-03-15,Regular,Latin America,Canada,4528.37
+CUST00205,Customer 205,2023-01-08,New,North America,USA,5537.19
+CUST00206,Customer 206,2023-09-09,New,Asia Pacific,USA,5643.63
+CUST00207,Customer 207,2023-12-13,Premium,Europe,Mexico,5202.43
+CUST00208,Customer 208,2022-02-14,New,North America,Mexico,9346.32
+CUST00209,Customer 209,2022-10-10,Regular,Europe,USA,840.61
+CUST00210,Customer 210,2022-02-14,Regular,North America,Mexico,6080.84
+CUST00211,Customer 211,2022-09-05,New,North America,Mexico,6009.04
+CUST00212,Customer 212,2023-02-23,Regular,North America,Mexico,5525.71
+CUST00213,Customer 213,2023-05-08,New,Latin America,Mexico,3271.43
+CUST00214,Customer 214,2023-06-24,Regular,Asia Pacific,Mexico,6871.29
+CUST00215,Customer 215,2022-06-09,Premium,Europe,Canada,4678.52
+CUST00216,Customer 216,2023-06-20,Regular,Asia Pacific,Canada,7084.68
+CUST00217,Customer 217,2022-10-28,Regular,Europe,Mexico,2166.36
+CUST00218,Customer 218,2023-05-21,Regular,North America,Mexico,2496.78
+CUST00219,Customer 219,2023-01-04,Premium,Latin America,Canada,3465.29
+CUST00220,Customer 220,2022-10-14,Premium,Europe,USA,1356.65
+CUST00221,Customer 221,2023-01-30,Premium,Asia Pacific,USA,2313.54
+CUST00222,Customer 222,2022-04-15,New,Middle East,Mexico,4775.73
+CUST00223,Customer 223,2023-12-07,Regular,North America,Mexico,9197.95
+CUST00224,Customer 224,2022-08-16,Regular,Latin America,Canada,4769.33
+CUST00225,Customer 225,2022-08-14,Premium,Asia Pacific,USA,3254.0
+CUST00226,Customer 226,2022-09-09,Regular,Europe,Canada,1892.22
+CUST00227,Customer 227,2022-08-23,New,Latin America,Canada,6573.41
+CUST00228,Customer 228,2022-07-28,Regular,Latin America,USA,6501.28
+CUST00229,Customer 229,2023-05-10,New,Latin America,USA,1092.76
+CUST00230,Customer 230,2023-03-21,Regular,Middle East,Canada,5338.15
+CUST00231,Customer 231,2023-04-10,New,Latin America,Canada,3350.22
+CUST00232,Customer 232,2023-10-07,Regular,Middle East,Mexico,9882.88
+CUST00233,Customer 233,2022-12-20,Regular,Middle East,Mexico,5148.65
+CUST00234,Customer 234,2023-10-13,Premium,Europe,Mexico,5170.39
+CUST00235,Customer 235,2023-06-07,New,Middle East,USA,9237.39
+CUST00236,Customer 236,2023-11-17,Regular,Asia Pacific,Mexico,8709.5
+CUST00237,Customer 237,2023-08-04,Regular,Europe,Canada,5555.25
+CUST00238,Customer 238,2023-02-24,Premium,North America,Canada,3475.81
+CUST00239,Customer 239,2022-11-21,Regular,North America,Mexico,3797.83
+CUST00240,Customer 240,2022-12-28,Regular,North America,USA,5190.43
+CUST00241,Customer 241,2022-11-03,New,Middle East,USA,5842.83
+CUST00242,Customer 242,2023-02-16,Regular,Middle East,Canada,8912.91
+CUST00243,Customer 243,2022-03-30,Regular,Middle East,Mexico,761.38
+CUST00244,Customer 244,2023-05-15,Premium,Middle East,Canada,8421.77
+CUST00245,Customer 245,2023-08-30,Regular,North America,USA,7427.7
+CUST00246,Customer 246,2023-03-01,Regular,North America,Canada,7704.12
+CUST00247,Customer 247,2022-06-22,Regular,Asia Pacific,USA,1072.5
+CUST00248,Customer 248,2022-02-19,Regular,North America,USA,4335.92
+CUST00249,Customer 249,2023-05-09,Regular,North America,Canada,3023.8
+CUST00250,Customer 250,2022-12-08,Regular,Latin America,Mexico,7978.76
+CUST00251,Customer 251,2022-03-10,Regular,Asia Pacific,Mexico,4751.29
+CUST00252,Customer 252,2023-08-19,Regular,Europe,Mexico,2849.18
+CUST00253,Customer 253,2023-05-24,Regular,North America,Mexico,5001.53
+CUST00254,Customer 254,2022-09-10,Premium,Latin America,Canada,6422.8
+CUST00255,Customer 255,2022-05-24,Premium,Europe,USA,8211.46
+CUST00256,Customer 256,2022-07-27,New,Middle East,Mexico,5855.05
+CUST00257,Customer 257,2023-10-14,Premium,Latin America,Mexico,2887.08
+CUST00258,Customer 258,2022-07-29,New,North America,Canada,1807.92
+CUST00259,Customer 259,2022-03-22,Regular,Asia Pacific,Canada,2490.55
+CUST00260,Customer 260,2022-03-10,Regular,Middle East,Mexico,4169.67
+CUST00261,Customer 261,2023-04-11,New,North America,Mexico,5604.92
+CUST00262,Customer 262,2023-07-02,New,Europe,Canada,689.96
+CUST00263,Customer 263,2022-11-24,Regular,Asia Pacific,Canada,6384.29
+CUST00264,Customer 264,2022-04-22,Regular,Europe,USA,1911.94
+CUST00265,Customer 265,2022-10-27,New,North America,Mexico,6011.62
+CUST00266,Customer 266,2022-07-17,Regular,North America,USA,3899.84
+CUST00267,Customer 267,2022-01-22,New,Asia Pacific,Mexico,559.86
+CUST00268,Customer 268,2023-02-26,Regular,Latin America,USA,6672.76
+CUST00269,Customer 269,2023-11-30,Regular,Europe,Mexico,6079.36
+CUST00270,Customer 270,2022-07-16,Regular,North America,USA,1337.42
+CUST00271,Customer 271,2022-12-08,New,Europe,Mexico,3173.81
+CUST00272,Customer 272,2023-10-28,Premium,Latin America,USA,7919.92
+CUST00273,Customer 273,2023-03-28,Regular,Asia Pacific,Mexico,8899.86
+CUST00274,Customer 274,2023-11-14,New,Asia Pacific,Canada,5589.06
+CUST00275,Customer 275,2022-02-25,Premium,Europe,Canada,7337.85
+CUST00276,Customer 276,2023-01-23,Regular,Europe,USA,5763.07
+CUST00277,Customer 277,2022-02-25,Regular,Latin America,Canada,1701.71
+CUST00278,Customer 278,2022-07-01,Regular,Europe,Mexico,7435.86
+CUST00279,Customer 279,2022-10-18,Regular,Asia Pacific,Canada,8943.94
+CUST00280,Customer 280,2022-05-06,Regular,Middle East,USA,4353.04
+CUST00281,Customer 281,2023-05-16,Regular,Europe,USA,7459.39
+CUST00282,Customer 282,2022-01-08,New,Middle East,USA,641.35
+CUST00283,Customer 283,2022-08-02,Regular,Asia Pacific,USA,8426.05
+CUST00284,Customer 284,2023-05-17,Premium,Middle East,Canada,2087.24
+CUST00285,Customer 285,2023-04-01,New,Asia Pacific,Canada,2260.34
+CUST00286,Customer 286,2022-08-23,Regular,Europe,Canada,2502.15
+CUST00287,Customer 287,2022-09-22,Regular,Latin America,USA,9787.53
+CUST00288,Customer 288,2023-06-19,Regular,Middle East,Mexico,8472.59
+CUST00289,Customer 289,2023-10-29,Regular,Europe,USA,2032.5
+CUST00290,Customer 290,2022-12-07,New,Europe,Canada,749.52
+CUST00291,Customer 291,2022-07-06,Regular,Latin America,Canada,6684.93
+CUST00292,Customer 292,2023-10-18,Regular,Europe,USA,5419.31
+CUST00293,Customer 293,2023-05-19,New,Europe,Canada,8925.18
+CUST00294,Customer 294,2022-12-14,Regular,Latin America,Mexico,7266.31
+CUST00295,Customer 295,2022-12-10,Premium,Europe,USA,8568.19
+CUST00296,Customer 296,2023-10-04,Regular,North America,USA,7472.38
+CUST00297,Customer 297,2022-01-13,Regular,Europe,Mexico,9721.31
+CUST00298,Customer 298,2022-05-17,New,North America,USA,2647.89
+CUST00299,Customer 299,2023-07-13,Regular,Europe,Mexico,3366.25
+CUST00300,Customer 300,2022-08-04,Regular,North America,USA,1690.1
+CUST00301,Customer 301,2022-11-18,Regular,Latin America,USA,5658.87
+CUST00302,Customer 302,2023-02-17,Regular,Middle East,Canada,6579.29
+CUST00303,Customer 303,2022-07-13,Regular,Asia Pacific,Mexico,4064.92
+CUST00304,Customer 304,2023-09-30,New,Middle East,USA,6254.68
+CUST00305,Customer 305,2023-05-07,Regular,Asia Pacific,Mexico,1585.02
+CUST00306,Customer 306,2022-08-14,Regular,Asia Pacific,Canada,8112.49
+CUST00307,Customer 307,2022-11-25,Regular,Europe,Mexico,4203.81
+CUST00308,Customer 308,2023-05-25,Premium,Asia Pacific,Mexico,3460.32
+CUST00309,Customer 309,2022-06-09,Regular,North America,Mexico,6649.56
+CUST00310,Customer 310,2023-06-22,Regular,North America,Canada,9527.72
+CUST00311,Customer 311,2023-02-14,Regular,Asia Pacific,USA,8033.02
+CUST00312,Customer 312,2022-02-05,Regular,North America,Canada,2966.11
+CUST00313,Customer 313,2022-04-26,Regular,Europe,Canada,6253.11
+CUST00314,Customer 314,2023-04-21,Regular,Asia Pacific,Mexico,9870.86
+CUST00315,Customer 315,2023-11-14,Regular,North America,Mexico,9354.33
+CUST00316,Customer 316,2022-09-24,New,Latin America,Canada,6608.48
+CUST00317,Customer 317,2023-05-21,Regular,North America,USA,9318.14
+CUST00318,Customer 318,2023-03-11,Regular,Asia Pacific,Mexico,8966.89
+CUST00319,Customer 319,2023-04-15,Regular,Europe,Canada,1462.94
+CUST00320,Customer 320,2023-06-10,Regular,Asia Pacific,Canada,2060.52
+CUST00321,Customer 321,2023-08-02,Regular,Asia Pacific,Mexico,6205.67
+CUST00322,Customer 322,2023-03-09,New,North America,Canada,7077.64
+CUST00323,Customer 323,2022-06-07,Premium,Europe,USA,6142.28
+CUST00324,Customer 324,2022-11-03,Regular,North America,Canada,5891.93
+CUST00325,Customer 325,2023-04-04,Regular,Asia Pacific,Mexico,7746.45
+CUST00326,Customer 326,2022-03-27,Premium,Middle East,Mexico,6992.3
+CUST00327,Customer 327,2022-08-24,Regular,Asia Pacific,Canada,1427.41
+CUST00328,Customer 328,2023-01-27,Regular,Middle East,Canada,6023.77
+CUST00329,Customer 329,2022-07-29,Regular,Europe,Canada,6886.33
+CUST00330,Customer 330,2023-09-22,Premium,Asia Pacific,Mexico,6156.41
+CUST00331,Customer 331,2023-04-30,New,Asia Pacific,Mexico,6694.98
+CUST00332,Customer 332,2022-06-13,Regular,Middle East,USA,1298.43
+CUST00333,Customer 333,2022-03-24,Regular,Middle East,Canada,4752.98
+CUST00334,Customer 334,2022-09-28,New,Asia Pacific,Canada,5479.64
+CUST00335,Customer 335,2023-03-24,New,Latin America,USA,1745.98
+CUST00336,Customer 336,2023-04-14,Premium,North America,USA,4337.28
+CUST00337,Customer 337,2022-09-17,Regular,North America,Mexico,5711.43
+CUST00338,Customer 338,2022-05-27,Regular,Middle East,Canada,9449.65
+CUST00339,Customer 339,2023-11-17,Premium,Latin America,Mexico,1040.31
+CUST00340,Customer 340,2022-04-27,Regular,Middle East,Mexico,6896.06
+CUST00341,Customer 341,2022-10-02,New,North America,Canada,7639.55
+CUST00342,Customer 342,2022-03-21,Regular,Middle East,Mexico,6039.12
+CUST00343,Customer 343,2023-12-17,Regular,Asia Pacific,Mexico,7990.92
+CUST00344,Customer 344,2022-05-06,New,Asia Pacific,USA,4209.52
+CUST00345,Customer 345,2022-11-15,Premium,Latin America,Canada,770.27
+CUST00346,Customer 346,2023-01-02,Premium,Europe,USA,5476.61
+CUST00347,Customer 347,2022-12-03,New,Middle East,Mexico,6613.5
+CUST00348,Customer 348,2022-08-12,Regular,North America,Mexico,1595.08
+CUST00349,Customer 349,2022-08-30,Regular,Asia Pacific,USA,9132.46
+CUST00350,Customer 350,2023-07-24,Regular,North America,USA,781.04
+CUST00351,Customer 351,2023-10-24,New,Europe,Canada,4319.17
+CUST00352,Customer 352,2022-05-04,New,Europe,Mexico,6453.58
+CUST00353,Customer 353,2022-09-23,Regular,Middle East,Mexico,7397.95
+CUST00354,Customer 354,2023-10-18,Regular,Europe,Canada,7859.35
+CUST00355,Customer 355,2022-08-22,Premium,Asia Pacific,USA,5363.88
+CUST00356,Customer 356,2022-01-09,Regular,Latin America,Canada,8487.05
+CUST00357,Customer 357,2022-10-02,New,Europe,Mexico,5992.38
+CUST00358,Customer 358,2023-12-05,Regular,North America,USA,3560.87
+CUST00359,Customer 359,2023-11-18,Premium,Latin America,Canada,1922.26
+CUST00360,Customer 360,2023-10-31,Regular,Europe,Canada,5900.65
+CUST00361,Customer 361,2023-05-28,Regular,Middle East,Mexico,9150.52
+CUST00362,Customer 362,2023-02-12,New,North America,Mexico,7321.58
+CUST00363,Customer 363,2023-03-05,Regular,Middle East,Mexico,9355.69
+CUST00364,Customer 364,2022-03-19,New,North America,USA,2759.67
+CUST00365,Customer 365,2023-08-07,Regular,Asia Pacific,Mexico,9002.42
+CUST00366,Customer 366,2022-07-29,Regular,North America,Mexico,4222.82
+CUST00367,Customer 367,2023-04-20,Premium,Asia Pacific,USA,4217.89
+CUST00368,Customer 368,2023-12-31,New,Europe,Canada,1347.06
+CUST00369,Customer 369,2022-09-09,New,Middle East,Mexico,5005.18
+CUST00370,Customer 370,2023-12-26,Regular,North America,Canada,2036.14
+CUST00371,Customer 371,2023-09-28,Regular,Latin America,Mexico,4050.43
+CUST00372,Customer 372,2022-11-06,Regular,North America,Mexico,8110.6
+CUST00373,Customer 373,2023-08-06,Regular,Latin America,USA,3035.75
+CUST00374,Customer 374,2023-08-11,Regular,Middle East,USA,9847.72
+CUST00375,Customer 375,2023-06-09,New,Asia Pacific,Canada,7363.36
+CUST00376,Customer 376,2022-05-06,Regular,Latin America,Mexico,3716.37
+CUST00377,Customer 377,2023-02-28,Regular,Latin America,Mexico,6231.78
+CUST00378,Customer 378,2022-08-25,Regular,Asia Pacific,Mexico,4779.92
+CUST00379,Customer 379,2022-12-11,Regular,Middle East,USA,891.39
+CUST00380,Customer 380,2023-10-19,Regular,North America,Mexico,5921.28
+CUST00381,Customer 381,2022-08-02,Premium,North America,USA,7954.09
+CUST00382,Customer 382,2023-12-06,Regular,North America,Mexico,4025.86
+CUST00383,Customer 383,2023-03-25,New,Asia Pacific,USA,8740.46
+CUST00384,Customer 384,2022-07-13,New,Middle East,USA,4769.49
+CUST00385,Customer 385,2023-06-22,Premium,Europe,Canada,1255.81
+CUST00386,Customer 386,2022-03-16,Regular,Asia Pacific,Mexico,8862.96
+CUST00387,Customer 387,2022-01-22,Regular,Latin America,USA,7057.58
+CUST00388,Customer 388,2022-02-10,Regular,Latin America,Canada,3373.55
+CUST00389,Customer 389,2023-01-22,Regular,Latin America,USA,7058.45
+CUST00390,Customer 390,2022-08-03,Regular,Middle East,Mexico,7675.78
+CUST00391,Customer 391,2022-08-02,New,Europe,Mexico,8203.65
+CUST00392,Customer 392,2022-06-30,Regular,North America,Canada,9696.65
+CUST00393,Customer 393,2022-07-07,Premium,Europe,Canada,6147.45
+CUST00394,Customer 394,2023-08-08,Regular,Europe,USA,3371.28
+CUST00395,Customer 395,2023-07-05,Regular,Europe,Canada,7368.86
+CUST00396,Customer 396,2022-04-05,Premium,Europe,Canada,7834.8
+CUST00397,Customer 397,2023-12-20,Regular,Europe,Mexico,5196.05
+CUST00398,Customer 398,2023-04-28,Regular,Asia Pacific,Mexico,564.98
+CUST00399,Customer 399,2022-07-03,Regular,Middle East,Mexico,6399.6
+CUST00400,Customer 400,2023-09-26,Premium,North America,USA,2726.54
+CUST00401,Customer 401,2023-03-31,Premium,Asia Pacific,Canada,8892.27
+CUST00402,Customer 402,2022-10-01,Regular,Middle East,Canada,968.91
+CUST00403,Customer 403,2023-04-29,Regular,Middle East,Mexico,1243.65
+CUST00404,Customer 404,2022-03-24,New,Middle East,USA,5616.28
+CUST00405,Customer 405,2022-07-21,New,Latin America,Mexico,4514.07
+CUST00406,Customer 406,2022-11-16,Regular,Middle East,USA,7844.9
+CUST00407,Customer 407,2023-07-29,Regular,Europe,Mexico,631.92
+CUST00408,Customer 408,2022-01-20,Regular,Europe,USA,5839.79
+CUST00409,Customer 409,2022-08-29,New,Latin America,Mexico,7785.39
+CUST00410,Customer 410,2022-07-23,New,Latin America,USA,3342.17
+CUST00411,Customer 411,2022-03-05,Regular,Latin America,USA,6255.37
+CUST00412,Customer 412,2023-01-09,New,Latin America,USA,9108.96
+CUST00413,Customer 413,2022-11-24,Regular,Middle East,USA,6629.49
+CUST00414,Customer 414,2022-01-12,Regular,Middle East,Mexico,3240.34
+CUST00415,Customer 415,2022-06-04,Regular,Middle East,USA,2059.25
+CUST00416,Customer 416,2022-08-30,Premium,Middle East,Canada,7561.02
+CUST00417,Customer 417,2023-08-17,Regular,Asia Pacific,Mexico,6927.26
+CUST00418,Customer 418,2023-08-18,Regular,Europe,USA,1110.39
+CUST00419,Customer 419,2022-02-09,New,Middle East,Mexico,8037.51
+CUST00420,Customer 420,2023-12-06,Premium,North America,Canada,2003.94
+CUST00421,Customer 421,2022-06-01,Regular,Europe,Mexico,9001.52
+CUST00422,Customer 422,2023-11-20,New,Latin America,Canada,9967.08
+CUST00423,Customer 423,2023-03-27,Regular,North America,USA,6436.39
+CUST00424,Customer 424,2022-11-13,Regular,North America,Mexico,9491.89
+CUST00425,Customer 425,2022-07-28,Regular,Asia Pacific,Canada,1938.97
+CUST00426,Customer 426,2022-09-12,Regular,Europe,Canada,6182.31
+CUST00427,Customer 427,2022-11-04,Premium,Latin America,Mexico,3649.72
+CUST00428,Customer 428,2022-09-27,Regular,Latin America,USA,1975.31
+CUST00429,Customer 429,2023-08-21,Premium,Europe,USA,1025.23
+CUST00430,Customer 430,2022-03-09,Regular,North America,Mexico,8728.04
+CUST00431,Customer 431,2022-01-11,Regular,Europe,Mexico,6131.23
+CUST00432,Customer 432,2023-08-15,Regular,Europe,USA,9709.09
+CUST00433,Customer 433,2022-04-03,Premium,Europe,Canada,1871.22
+CUST00434,Customer 434,2022-02-17,Regular,Latin America,USA,1510.66
+CUST00435,Customer 435,2023-01-21,Regular,Latin America,Mexico,3287.59
+CUST00436,Customer 436,2022-03-09,New,Latin America,Canada,7981.86
+CUST00437,Customer 437,2023-11-21,New,Middle East,Canada,1330.39
+CUST00438,Customer 438,2023-04-26,New,Middle East,Canada,7168.21
+CUST00439,Customer 439,2023-07-31,New,Europe,Mexico,8753.35
+CUST00440,Customer 440,2022-11-05,Premium,Middle East,Canada,3986.15
+CUST00441,Customer 441,2023-12-28,Regular,North America,USA,9517.5
+CUST00442,Customer 442,2023-12-07,New,Asia Pacific,USA,946.19
+CUST00443,Customer 443,2022-01-30,Regular,Europe,Canada,9248.36
+CUST00444,Customer 444,2023-10-13,Premium,North America,Canada,3772.99
+CUST00445,Customer 445,2022-04-29,Regular,Middle East,USA,8527.19
+CUST00446,Customer 446,2022-11-29,New,Asia Pacific,USA,8976.39
+CUST00447,Customer 447,2023-06-02,Regular,North America,Canada,6284.4
+CUST00448,Customer 448,2023-03-03,New,Asia Pacific,Canada,4479.64
+CUST00449,Customer 449,2022-01-25,Regular,North America,Mexico,3355.41
+CUST00450,Customer 450,2023-10-22,Regular,Asia Pacific,Mexico,9998.97
+CUST00451,Customer 451,2023-05-02,Regular,North America,Canada,1694.75
+CUST00452,Customer 452,2022-02-20,Regular,Latin America,USA,8477.12
+CUST00453,Customer 453,2023-06-21,New,Middle East,Mexico,8308.04
+CUST00454,Customer 454,2022-12-06,New,Latin America,USA,2030.11
+CUST00455,Customer 455,2023-06-19,New,Asia Pacific,USA,2712.85
+CUST00456,Customer 456,2023-11-27,Premium,Middle East,Mexico,1017.73
+CUST00457,Customer 457,2022-06-29,Regular,North America,USA,2550.14
+CUST00458,Customer 458,2023-05-04,Premium,Europe,USA,8341.03
+CUST00459,Customer 459,2022-11-22,Regular,Europe,Canada,8144.39
+CUST00460,Customer 460,2022-01-25,Regular,Latin America,Canada,6857.7
+CUST00461,Customer 461,2023-01-14,Regular,North America,Mexico,9418.33
+CUST00462,Customer 462,2023-06-28,Regular,Middle East,Canada,8602.53
+CUST00463,Customer 463,2022-09-28,Premium,North America,Canada,2635.13
+CUST00464,Customer 464,2022-10-14,Regular,Asia Pacific,Mexico,9144.79
+CUST00465,Customer 465,2023-10-26,Regular,Middle East,USA,8485.99
+CUST00466,Customer 466,2022-12-21,Regular,Latin America,Mexico,3220.34
+CUST00467,Customer 467,2023-03-07,Regular,Europe,USA,9900.62
+CUST00468,Customer 468,2022-02-27,Regular,North America,USA,9053.96
+CUST00469,Customer 469,2022-02-15,Regular,Asia Pacific,Mexico,7885.64
+CUST00470,Customer 470,2023-05-28,Premium,Middle East,Canada,2743.92
+CUST00471,Customer 471,2022-01-04,New,Latin America,USA,6222.04
+CUST00472,Customer 472,2023-01-05,New,Middle East,Mexico,817.33
+CUST00473,Customer 473,2023-09-03,New,Asia Pacific,Mexico,1098.6
+CUST00474,Customer 474,2023-08-07,Regular,Asia Pacific,USA,4710.64
+CUST00475,Customer 475,2022-07-20,Regular,North America,USA,8236.17
+CUST00476,Customer 476,2023-09-22,New,Middle East,Canada,7540.52
+CUST00477,Customer 477,2022-12-28,Regular,Middle East,Canada,8741.99
+CUST00478,Customer 478,2022-03-02,New,Europe,USA,6565.64
+CUST00479,Customer 479,2022-01-19,Regular,Middle East,Mexico,3322.54
+CUST00480,Customer 480,2023-05-23,New,Middle East,Mexico,1953.3
+CUST00481,Customer 481,2023-09-01,Regular,Europe,USA,9578.22
+CUST00482,Customer 482,2022-10-14,Regular,North America,Mexico,2294.28
+CUST00483,Customer 483,2023-01-14,New,Middle East,USA,2922.61
+CUST00484,Customer 484,2022-04-27,Regular,North America,USA,7436.59
+CUST00485,Customer 485,2022-02-11,Regular,Middle East,Mexico,9325.66
+CUST00486,Customer 486,2022-10-09,Premium,Latin America,Canada,7988.03
+CUST00487,Customer 487,2023-12-05,Regular,North America,USA,7491.88
+CUST00488,Customer 488,2023-07-30,Regular,Europe,USA,8617.27
+CUST00489,Customer 489,2023-03-28,New,Asia Pacific,Mexico,7399.21
+CUST00490,Customer 490,2023-03-17,Regular,North America,Canada,3914.31
+CUST00491,Customer 491,2023-10-29,Regular,Middle East,Canada,8705.21
+CUST00492,Customer 492,2022-11-25,Regular,Latin America,Canada,1747.09
+CUST00493,Customer 493,2023-07-14,Regular,Europe,Mexico,2006.35
+CUST00494,Customer 494,2022-01-24,New,North America,USA,1779.88
+CUST00495,Customer 495,2023-08-11,Premium,Asia Pacific,Mexico,1294.5
+CUST00496,Customer 496,2022-08-22,Regular,North America,USA,1881.12
+CUST00497,Customer 497,2023-04-30,New,Asia Pacific,USA,9773.72
+CUST00498,Customer 498,2023-06-28,Regular,Asia Pacific,Mexico,5138.53
+CUST00499,Customer 499,2023-12-22,Regular,Asia Pacific,USA,9195.16
+CUST00500,Customer 500,2022-12-21,Premium,Middle East,Mexico,861.36
